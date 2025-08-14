@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高級千層蛋糕</title>
+<style>
+  /* 全局設定 */
+  body {
+    font-family: 'Noto Serif TC', serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #fffaf5;
+  }
+  a { text-decoration: none; color: inherit; }
+
+  /* Banner */
+  .banner {
+    background-image: url('banner-cake.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  }
+  .banner h1 {
+    font-size: 3rem;
+    margin: 0;
+  }
+
+  /* 產品展示 */
+  .products {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  .products h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+  }
+  .product {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+  }
+  .product:hover {
+    transform: scale(1.03);
+  }
+  .product img {
+    width: 100%;
+    display: block;
+  }
+  .product-info {
+    padding: 20px;
+  }
+  .product-info h3 {
+    margin: 0 0 10px 0;
+  }
+  .product-info p {
+    margin: 0;
+    font-weight: bold;
+    color: #b36b2d;
+  }
+
+  /* 訂購表單 */
+  .order {
+    padding: 60px 20px;
+    background-color: #fff3e6;
+    text-align: center;
+  }
+  .order h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  .order form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .order input, .order textarea, .order select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+  }
+  .order button {
+    padding: 15px;
+    background-color: #b36b2d;
+    color: #fff;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .order button:hover {
+    background-color: #8c4c1b;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>手工千層蛋糕</h1>
+  </section>
+
+  <!-- 產品展示 -->
+  <section class="products">
+    <h2>精選蛋糕款式</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="cake1.jpg" alt="經典原味千層蛋糕">
+        <div class="product-info">
+          <h3>經典原味</h3>
+          <p>NT$980</p>
+        </div>
+      </div>
+      <div class="product">
+        <img src="cake2.jpg" alt="巧克力千層蛋糕">
+        <div class="product-info">
+          <h3>巧克力風味</h3>
+          <p>NT$950</p>
+        </div>
+      </div>
+      <div class="product">
+        <img src="cake3.jpg" alt="抹茶千層蛋糕">
+        <div class="product-info">
+          <h3>抹茶濃香</h3>
+          <p>NT$980</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 訂購表單 -->
+  <section class="order">
+    <h2>線上訂購</h2>
+    <form>
+      <input type="text" name="name" placeholder="姓名" required>
+      <input type="tel" name="phone" placeholder="電話" required>
+      <input type="text" name="address" placeholder="地址" required>
+      <select name="cake" required>
+        <option value="">選擇蛋糕款式</option>
+        <option value="original">經典原味</option>
+        <option value="choco">巧克力風味</option>
+        <option value="matcha">抹茶濃香</option>
+      </select>
+      <input type="number" name="quantity" placeholder="數量" min="1" required>
+      <textarea name="note" placeholder="備註"></textarea>
+      <button type="submit">送出訂單</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 手工千層蛋糕 | 聯絡電話: 0912-345-678
+  </footer>
+
+</body>
+</html>
